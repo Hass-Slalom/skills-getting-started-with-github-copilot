@@ -31,6 +31,23 @@ A super simple FastAPI application that allows students to view and sign up for 
 | ------ | ----------------------------------------------------------------- | ------------------------------------------------------------------- |
 | GET    | `/activities`                                                     | Get all activities with their details and current participant count |
 | POST   | `/activities/{activity_name}/signup?email=student@mergington.edu` | Sign up for an activity                                             |
+| DELETE | `/activities/{activity_name}/signup?email=student@mergington.edu` | Unregister from an activity                                         |
+
+## Running Tests
+
+Backend tests are in the top-level `tests/` directory.
+
+Run all tests:
+
+```
+pytest
+```
+
+Run with coverage:
+
+```
+pytest --cov=src --cov-report=term-missing
+```
 
 ## Data Model
 
